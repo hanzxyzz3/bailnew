@@ -2,7 +2,7 @@
 
 <p align="center">
 
-  <img src="https://ganga--link--ghhzdp9sv8hk.code.run/i/z8u9jfez5n.jpg" width="180" alt="KelraCode"/>
+  <img src="https://ganga--link--ghhzdp9sv8hk.code.run/i/z8u9jfez5n.jpg" width="200" alt="KelraCode"/>
 
 </p>
 
